@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Configure debugging mode.
-define( 'ABLEPLAYER_DEBUG', true );
+define( 'ABLEPLAYER_DEBUG', false );
 
 // Get current version number.
 define( 'ABLEPLAYER_VERSION', '2.5.0' );
