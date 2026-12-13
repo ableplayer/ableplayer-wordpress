@@ -15,7 +15,7 @@
  * Text Domain: ableplayer
  * License:     MIT
  * License URI: https://github.com/ableplayer/ableplayer-wordpress/blob/master/LICENSE
- * Version:     2.4.0
+ * Version:     2.5.0
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -23,10 +23,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Configure debugging mode.
-define( 'ABLEPLAYER_DEBUG', false );
+define( 'ABLEPLAYER_DEBUG', true );
 
 // Get current version number.
-define( 'ABLEPLAYER_VERSION', '2.4.0' );
+define( 'ABLEPLAYER_VERSION', '2.5.0' );
 
 require_once plugin_dir_path( __FILE__ ) . 'inc/settings.php';
 require_once plugin_dir_path( __FILE__ ) . 'inc/generator.php';
@@ -679,7 +679,6 @@ function ableplayer_is_true( $condition ) {
 		return false;
 	}
 }
-
 
 add_action( 'admin_notices', 'ableplayer_status_notice', 10 );
 /**
