@@ -1,2 +1,10 @@
 .DS_Store
 vendor
+src/node_modules/.bin
+src/node_modules/@types
+src/node_modules/dompurify
+src/node_modules/dotenv
+src/node_modules/jquery
+src/node_modules/sax
+src/node_modules/xml-js
+src/node_modules/.package-lock.json
