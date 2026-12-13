@@ -9,7 +9,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 2.5.0
 License: MIT
-License URI: https://github.com/ableplayer/ableplayer-wordpress/blob/master/LICENSE
+License URI: https://github.com/ableplayer/ableplayer-wordpress/blob/main/LICENSE
 
 Accessible HTML5 media player
 

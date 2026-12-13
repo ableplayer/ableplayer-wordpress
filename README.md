@@ -10,7 +10,7 @@ This GitHub repo is for development between stable versions.
 
 See the main [Able Player](http://ableplayer.github.io/ableplayer) project page for more details about Able Player.
 
-[![Code Linting](https://github.com/ableplayer/ableplayer-wordpress/actions/workflows/main.yml/badge.svg)](https://github.com/ableplayer/ableplayer-wordpress/actions/workflows/main.yml) [![PHPUnit](https://github.com/ableplayer/ableplayer-wordpress/actions/workflows/phpunit.yml/badge.svg)](https://github.com/ableplayer/ableplayer-wordpress/actions/workflows/phpunit.yml) [![License](https://img.shields.io/badge/license-GPL--2.0%2B-green.svg)](https://www.gnu.org/license/gpl-2.0.html)
+[![Code Linting](https://github.com/ableplayer/ableplayer-wordpress/actions/workflows/main.yml/badge.svg)](https://github.com/ableplayer/ableplayer-wordpress/actions/workflows/main.yml) [![PHPUnit](https://github.com/ableplayer/ableplayer-wordpress/actions/workflows/phpunit.yml/badge.svg)](https://github.com/ableplayer/ableplayer-wordpress/actions/workflows/phpunit.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Able Player for WordPress Build Environment
 
@@ -19,7 +19,7 @@ See the main [Able Player](http://ableplayer.github.io/ableplayer) project page 
 * Tested up to: 7.2
 * Stable tag: `2.5.0`
 * License: MIT
-* License URI: https://github.com/ableplayer/ableplayer-wordpress/blob/master/LICENSE
+* License URI: https://github.com/ableplayer/ableplayer-wordpress/blob/main/LICENSE
 
 This is the development environment for Able Player for WordPress
 
