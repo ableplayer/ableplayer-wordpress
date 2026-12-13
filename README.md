@@ -15,7 +15,7 @@ See the main [Able Player](http://ableplayer.github.io/ableplayer) project page 
 ## Able Player for WordPress Build Environment
 
 * Tags: html5,media,audio,video,accessibility
-* Requires at least: 4.9
+* Requires at least: 6.4
 * Tested up to: 7.2
 * Stable tag: `2.5.0`
 * License: MIT
