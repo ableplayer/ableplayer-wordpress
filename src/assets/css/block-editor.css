@@ -1,0 +1,35 @@
+.wp-block-ableplayer-player {
+	padding: 1rem;
+}
+
+.wp-block-ableplayer-player .ableplayer-block-preview {
+	position: relative;
+	margin: -1rem -1rem 1rem -1rem;
+}
+
+.wp-block-ableplayer-player .ableplayer-block-preview + button[aria-expanded="true"] {
+	margin-bottom: 1rem;
+}
+
+.wp-block-ableplayer-player .ableplayer-block-preview iframe {
+	display: block;
+	width: 100%;
+	border: 0;
+}
+
+.wp-block-ableplayer-player .ableplayer-preview-overlay {
+	position: absolute;
+	inset: 0;
+}
+
+.wp-block-ableplayer-player .ableplayer-block-section {
+	margin: 1rem 0;
+}
+
+.wp-block-ableplayer-player .ableplayer-block-file {
+	margin: 1rem 0;
+}
+
+.wp-block-ableplayer-player .ableplayer-block-controls > .ableplayer-block-file {
+	margin-top: 1.5rem;
+}

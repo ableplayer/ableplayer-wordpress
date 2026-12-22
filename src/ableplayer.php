@@ -31,6 +31,7 @@ define( 'ABLEPLAYER_VERSION', '2.5.0' );
 require_once plugin_dir_path( __FILE__ ) . 'inc/settings.php';
 require_once plugin_dir_path( __FILE__ ) . 'inc/generator.php';
 require_once plugin_dir_path( __FILE__ ) . 'inc/kses.php';
+require_once plugin_dir_path( __FILE__ ) . 'inc/block.php';
 
 register_activation_hook( __FILE__, 'ableplayer_activation' );
 /**

@@ -30,17 +30,20 @@ This plug-in uses Able Player, an open-source fully-accessible cross-browser HTM
 
 == Instructions for Use ==
 
-There are currently three ways to add an Able Player instance to a WordPress site:
+There are currently four ways to add an Able Player instance to a WordPress site:
 
-1. Go to Settings > Able Player > Settings and enable the options to use Able Player for all video, audio, and playlists. Able Player will automatically replace MediaElement.js or the default WordPress video/audio blocks with Able Player.
-2. Go to Settings > Able Player > Shortcodes to generate an `[ableplayer]` shortcode.
-3. Enter or paste any valid HTML5 Able Player code into your web page. Full documentation is available on the [Able Player](http://ableplayer.github.io/ableplayer) project page on GitHub.
+1. Add an Able Player block in the block editor.
+2. Go to Settings > Able Player > Settings and enable the options to use Able Player for all video, audio, and playlists. Able Player will automatically replace MediaElement.js or the default WordPress video/audio blocks with Able Player.
+3. Go to Settings > Able Player > Shortcodes to generate an `[ableplayer]` shortcode.
+4. Enter or paste any valid HTML5 Able Player code into your web page. Full documentation is available on the [Able Player](http://ableplayer.github.io/ableplayer) project page on GitHub.
 
-Using the media rewriting in option #1, Able Player will replace any `audio` or `video` block. Any tracks added to that block will be automatically handled, giving you support for all the standard Able Player features: captions, navigable transcripts, subtitles, chapters, and audio description.
+In the Able Player block, select or enter a URL for the main audio or video file to display a player preview. Select the block to open its settings; use the settings button to collapse or reopen them. For video, you can also provide a poster and synchronized described and sign language videos. Add alternative sources with media queries to serve different files (for example, `(orientation: portrait)`); alternatives are checked in order before the main fallback. Add as many WebVTT captions, subtitles, chapters, and description tracks as needed. Subtitles require a language code such as `es`. For each alternative video, provide corresponding described and sign language versions if needed. Cross-origin files, particularly WebVTT tracks, must permit requests from your site via CORS. Playlists are not supported by the block.
 
-Using option #2, you can create Able Player shortcodes that support most of the basic Able Player features, with support for Vimeo, YouTube, or local video.
+Using the media rewriting in option #2, Able Player will replace any `audio` or `video` block. Any tracks added to that block will be automatically handled, giving you support for all the standard Able Player features: captions, navigable transcripts, subtitles, chapters, and audio description.
 
-Option #3 supports the full scope of Able Player features.
+Using option #3, you can create Able Player shortcodes that support most of the basic Able Player features, with support for Vimeo, YouTube, or local video.
+
+Option #4 supports the full scope of Able Player features.
 
 == The [ableplayer] shortcode ==
 
@@ -62,7 +65,7 @@ The `[ableplayer]` shortcode supports the following attributes.
 * `youtube-sign-src` - YouTube URL or ID of a sign language interpreted accompanying video
 * `vimeo-desc-id` - Vimeo URL or ID of a described version of the video
 
-All captions, subtitles, chapters, and descriptions tracks must be in `.vtt` format. The shortcode only supports a single set of values for each type of data; to add multiple tracks of the same type you can use the Video block or add custom HTML.
+All captions, subtitles, chapters, and descriptions tracks must be in `.vtt` format. The shortcode only supports a single set of values for each type of data; to add multiple tracks of the same type you can use the Able Player block, the Video block, or add custom HTML.
 
 Either an attachment ID or a URL for your track `.vtt` is required; you can optionally add a language code and a custom label:
 
