@@ -6,7 +6,7 @@ Donate link: https://www.joedolson.com/donate/
 Tags: html5,media,audio,video,accessibility
 Requires at least: 6.7
 Tested up to: 7.2
-Requires PHP: 8.0
+Requires PHP: 8.1
 Stable tag: 2.5.0
 License: MIT
 License URI: https://github.com/ableplayer/ableplayer-wordpress/blob/main/LICENSE
